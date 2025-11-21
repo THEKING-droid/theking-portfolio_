@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>THEKING — Portafolio Minecraft</title>
+  <meta name="description" content="THEKING — Constructor profesional Minecraft. Construcción, redstone, plugins, datapacks, optimización y producción de servidores." />
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<!-- MODO INICIAL: claro -->
+<body class="theme-light">
+  <!-- LOADER -->
+  <div id="loader" class="loader" role="status" aria-hidden="false">
+    <div class="loader-inner">
+      <div class="glow-box" aria-hidden="true"></div>
+      <div class="loader-text">Cargando mundo...</div>
+    </div>
+  </div>
+
+  <!-- TOP NAV -->
+  <header class="topbar" role="banner">
+    <div class="brand" aria-hidden="false">
+      <div class="logo" role="img" aria-label="Logo THEKING">THE<br>KING</div>
+      <div class="brand-info">
+        <h1 class="brand-title">THEKING</h1>
+        <p class="brand-sub" data-i18n="brand-sub">I build worlds — You live in them.</p>
+      </div>
+    </div>
+
+    <nav class="nav" role="navigation" aria-label="Main navigation">
+      <button id="mobileToggle" class="hamburger" aria-label="Abrir menú">☰</button>
+      <ul class="nav-list" id="navList" role="menubar">
+        <li role="none"><a class="nav-link" role="menuitem" href="#perfil" data-i18n="nav_perfil">Perfil</a></li>
+        <li role="none"><a class="nav-link" role="menuitem" href="#servicios" data-i18n="nav_servicios">Servicios</a></li>
+        <li role="none"><a class="nav-link" role="menuitem" href="#catalogo" data-i18n="nav_catalogo">Catálogo</a></li>
+        <li role="none"><a class="nav-link" role="menuitem" href="#proyectos" data-i18n="nav_proyectos">Proyectos</a></li>
+        <li role="none"><a class="nav-link" role="menuitem" href="#precios" data-i18n="nav_precios">Precios</a></li>
+        <li role="none"><a class="nav-link" role="menuitem" href="#testimonios" data-i18n="nav_testimonios">Testimonios</a></li>
+        <li role="none"><a class="nav-link" role="menuitem" href="#extras" data-i18n="nav_extras">Extras</a></li>
+        <li role="none"><a class="nav-link" role="menuitem" href="#contacto" data-i18n="nav_contacto">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <div class="controls" role="region" aria-label="Controles">
+      <button id="langToggle" class="pill" aria-pressed="false">EN</button>
+      <button id="themeToggle" class="pill" aria-pressed="false">Modo</button>
+      <button id="hirebtn" class="cta" data-i18n="btn_hire">Contratar</button>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main class="wrap" id="top">
+    <!-- PERFIL -->
+    <section id="perfil" class="card section" data-section>
+      <div class="section-head">
+        <h2 class="title" data-i18n="perfil_title">No diseño mapas… diseño experiencias.</h2>
+        <div class="sub" data-i18n="perfil_sub">Soy <strong>THEKING</strong> — builder, developer y productor de servidores Minecraft.</div>
+      </div>
+
+      <div class="grid">
+        <div class="col">
+          <h3 data-i18n="perfil_bio_title">Mini-bio</h3>
+          <p class="muted" data-i18n="perfil_bio_text">
+            Con más de <strong>5 años</strong> de experiencia, he entregado mapas, sistemas y servidores para comunidades competitivas y privadas.
+            Trabajo con versiones modernas y legacy (1.8+), y me especializo en optimización, integración y producción completa.
+          </p>
+
+          <h3 data-i18n="perfil_contact_title">Contacto rápido</h3>
+          <p class="muted">
+            <span class="money">📧 accel77@gmail.com</span> • Instagram: <span class="muted">@_axel_x7r</span>
+          </p>
+
+          <h3 data-i18n="perfil_stack_title">Stack & herramientas</h3>
+          <ul>
+            <li>WorldEdit / FAWE / VoxelSniper / WorldPainter</li>
+            <li>Paper / Spigot / Purpur</li>
+            <li>BlockBench / MCreator / Datapacks</li>
+            <li>VSCode / Git / GIMP / Photoshop</li>
+          </ul>
+        </div>
+
+        <div class="col sidebar" aria-hidden="false">
+          <div class="card-mini">
+            <h4 class="title-small" data-i18n="perfil_especialidades_title">Especialidades</h4>
+            <ul>
+              <li>Construcción Premium</li>
+              <li>Redstone Industrial</li>
+              <li>Comandos / Datapacks</li>
+              <li>Plugins & Mods</li>
+              <li>Optimización / TPS</li>
+            </ul>
+          </div>
+
+          <div class="card-mini">
+            <h4 class="title-small" data-i18n="perfil_stats_title">Stats</h4>
+            <ul>
+              <li><strong>40+</strong> mapas entregados</li>
+              <li><strong>200+</strong> mecanismos redstone (varios a escala)</li>
+              <li><strong>99%</strong> clientes satisfechos</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+        <!-- SERVICIOS -->
+    <section id="servicios" class="card section" data-section>
+      <div class="section-head">
+        <h2 class="title" data-i18n="servicios_title">Servicios Profesionales</h2>
+        <p class="sub" data-i18n="servicios_sub">
+          Trabajo cada proyecto con precisión, estética y optimización. Nada de mapas vacíos: construyo mundos completos.
+        </p>
+      </div>
+
+      <div class="grid">
+        <div class="col">
+          <h3 data-i18n="servicios_builds_title">Construcción (Builds)</h3>
+          <ul>
+            <li data-i18n="servicios_builds_1">Mapas temáticos, lobbys, spawn, arenas.</li>
+            <li data-i18n="servicios_builds_2">Supervivencia, skyblock, prisons, pvp.</li>
+            <li data-i18n="servicios_builds_3">Mapas de aventura diseñados desde cero.</li>
+          </ul>
+
+          <h3 data-i18n="servicios_redstone_title">Redstone Profesional</h3>
+          <ul>
+            <li data-i18n="servicios_redstone_1">Sistemas automáticos sin pérdida de TPS.</li>
+            <li data-i18n="servicios_redstone_2">Máquinas industriales.</li>
+            <li data-i18n="servicios_redstone_3">Mecanismos complejos estilo ciencia.</li>
+          </ul>
+        </div>
+
+        <div class="col">
+          <h3 data-i18n="servicios_comandos_title">Comandos & Datapacks</h3>
+          <ul>
+            <li data-i18n="servicios_comandos_1">Scoreboards avanzados.</li>
+            <li data-i18n="servicios_comandos_2">Kits, rangos y progresiones dinámicas.</li>
+            <li data-i18n="servicios_comandos_3">Sistemas automáticos de eventos.</li>
+          </ul>
+
+          <h3 data-i18n="servicios_backend_title">Plugins & Backend</h3>
+          <ul>
+            <li data-i18n="servicios_backend_1">Plugins personalizados en Java.</li>
+            <li data-i18n="servicios_backend_2">Configuración de servidores Paper.</li>
+            <li data-i18n="servicios_backend_3">Optimización de rendimiento extremo.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATALOGO -->
+    <section id="catalogo" class="card section" data-section>
+      <div class="section-head">
+        <h2 class="title" data-i18n="catalogo_title">Catálogo de Compra</h2>
+        <p class="sub" data-i18n="catalogo_sub">Soluciones listas para entregar, modificables o personalizadas.</p>
+      </div>
+
+      <div class="grid catalogo-grid">
+        <div class="catalogo-item">
+          <h3 data-i18n="catalogo_obby_title">Obby Servers</h3>
+          <p data-i18n="catalogo_obby_desc">Kits, niveles, progresión, efectos, checkpoints, multiverso.</p>
+          <span class="money">$15–$40</span>
+        </div>
+
+        <div class="catalogo-item">
+          <h3 data-i18n="catalogo_500_title">Mapas < 500×500</h3>
+          <p data-i18n="catalogo_500_desc">Lobbys, islas, prisons, pvp arenas, skyblock islands.</p>
+          <span class="money">$10–$30</span>
+        </div>
+
+        <div class="catalogo-item">
+          <h3 data-i18n="catalogo_redstone_title">Redstone Compleja</h3>
+          <p data-i18n="catalogo_redstone_desc">Máquinas grandes, puertas industriales, farms masivas.</p>
+          <span class="money">$10–$25</span>
+        </div>
+
+        <div class="catalogo-item">
+          <h3 data-i18n="catalogo_plugins_title">Plugins Personalizados</h3>
+          <p data-i18n="catalogo_plugins_desc">Sistemas únicos hechos a medida del servidor.</p>
+          <span class="money">$15–$50</span>
+        </div>
+
+        <div class="catalogo-item">
+          <h3 data-i18n="catalogo_maps_title">Mapas Premium</h3>
+          <p data-i18n="catalogo_maps_desc">Mapas exclusivos con lore, detalles, mecánicas y rutas.</p>
+          <span class="money">$30–$60</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="proyectos" class="card section" data-section>
+      <div class="section-head">
+        <h2 class="title" data-i18n="proyectos_title">Proyectos Destacados (sin imágenes)</h2>
+        <p class="sub" data-i18n="proyectos_sub">Descripción extendida de builds y mecánicas realizadas.</p>
+      </div>
+
+      <ul class="project-list">
+        <li data-i18n="proyecto_1">⚒ Lobby medieval con sistemas de partículas, hologramas y rutas guiadas.</li>
+        <li data-i18n="proyecto_2">⚡ Máquina de redstone industrial capaz de procesar 20k ítems por ciclo.</li>
+        <li data-i18n="proyecto_3">🏰 Isla temática con estructuras escondidas y progresión de historia.</li>
+        <li data-i18n="proyecto_4">🔥 Sistema modular de quests con NPCs y recompensas dinámicas.</li>
+      </ul>
+    </section>
+
+    <!-- PRECIOS -->
+    <section id="precios" class="card section" data-section>
+      <div class="section-head">
+        <h2 class="title" data-i18n="precios_title">Precios</h2>
+        <p class="sub" data-i18n="precios_sub">Los precios varían según complejidad y tamaño.</p>
+      </div>
+
+      <div class="price-table">
+        <div class="price-item">
+          <h3 data-i18n="precio_builds_title">Builds</h3>
+          <p class="muted" data-i18n="precio_builds_text">Desde <span class="money">$5</span> hasta <span class="money">$60</span>.</p>
+        </div>
+
+        <div class="price-item">
+          <h3 data-i18n="precio_redstone_title">Redstone</h3>
+          <p class="muted" data-i18n="precio_redstone_text">Corto <span class="money">$10</span> • Medio <span class="money">$17</span> • Largo <span class="money">$25</span></p>
+        </div>
+
+        <div class="price-item">
+          <h3 data-i18n="precio_plugins_title">Plugins & Mods</h3>
+          <p class="muted" data-i18n="precio_plugins_text">Entre <span class="money">$10</span> y <span class="money">$50</span>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIOS -->
+    <section id="testimonios" class="card section" data-section>
+      <div class="section-head">
+        <h2 class="title" data-i18n="testimonios_title">Testimonios</h2>
+        <p class="sub" data-i18n="testimonios_sub">Opiniones reales de clientes satisfechos.</p>
+      </div>
+
+      <div class="test-list">
+        <div class="test-item" data-i18n="test_1">“Trabajo limpio, rápido y profesional. Excelente comunicación.”</div>
+        <div class="test-item" data-i18n="test_2">“El mejor builder que he contratado. Mis jugadores quedaron locos.”</div>
+        <div class="test-item" data-i18n="test_3">“Me creó un sistema de redstone que ni YouTube explica.”</div>
+      </div>
+    </section>
+
+    <!-- EXTRAS -->
+    <section id="extras" class="card section" data-section>
+      <div class="section-head">
+        <h2 class="title" data-i18n="extras_title">Extras Adicionales</h2>
+      </div>
+
+      <ul class="extra-list">
+        <li data-i18n="extra_1">Marketing del servidor</li>
+        <li data-i18n="extra_2">Scoreboards personalizados</li>
+        <li data-i18n="extra_3">Efectos visuales</li>
+        <li data-i18n="extra_4">Sistemas de progreso</li>
+      </ul>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="card section" data-section>
+      <div class="section-head">
+        <h2 class="title" data-i18n="contacto_title">Contacto</h2>
+      </div>
+
+      <p class="muted" data-i18n="contacto_sub">Correo directo:</p>
+      <p class="money">accel77@gmail.com</p>
+
+      <button id="mailbtn" class="cta" data-i18n="contacto_btn">Enviar correo</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
